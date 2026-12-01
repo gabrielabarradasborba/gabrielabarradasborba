@@ -54,3 +54,11 @@ An interactive pixel art game featuring storytelling,
 mazes, characters and challenges.
 
 **Technologies:** Bitsy, Pixel Art and Game Design.
+
+
+## 📫 Connect with me
+
+Let's connect and share knowledge about technology,
+programming and cybersecurity!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielabarradasborba)
