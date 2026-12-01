@@ -32,3 +32,25 @@ academic projects and continuous learning.
 - Ethical Hacking
 - Software Development
 - Computer Networks
+
+## 📂 Academic Projects
+
+### 🔐 Cofre Seguro
+A password management system developed in Python,
+focused on password strength, risk analysis,
+auditing and report generation.
+
+**Technologies:** Python and File Handling.
+
+### 🌊 RIObeirinhos
+A water quality monitoring project designed to
+identify environmental changes in the Capibaribe
+River through sensors and digital solutions.
+
+**Technologies:** Arduino, Sensors and IoT.
+
+### 🎮 Bitsy Game
+An interactive pixel art game featuring storytelling,
+mazes, characters and challenges.
+
+**Technologies:** Bitsy, Pixel Art and Game Design.
