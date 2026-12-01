@@ -1,4 +1,15 @@
+<div align="center">
+
 # Hi there! I'm Gabriela 👋
+
+**Computer Science Student | Cybersecurity Enthusiast**
+
+![Profile](https://img.shields.io/badge/Computer%20Science-CESAR%20School-6C63FF?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Interest-Cybersecurity-6C63FF?style=for-the-badge&logo=hackthebox&logoColor=white)
+
+</div>
+
+---
 
 ## 👩🏻‍💻 About me
 
@@ -62,3 +73,12 @@ Let's connect and share knowledge about technology,
 programming and cybersecurity!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielabarradasborba)
+
+
+---
+
+<div align="center">
+
+*Always learning, building and exploring technology.*
+
+</div>
