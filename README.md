@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there! I'm Gabriela 👋
+# Hi there! I'm Gabriela 
 
 **Computer Science Student | Cybersecurity Enthusiast**
 
@@ -21,14 +21,14 @@ Cybersecurity, Information Security and Software Development.
 Currently, I'm developing my programming skills through
 academic projects and continuous learning.
 
-- 🎓 Computer Science student at CESAR School
-- 🔐 Interested in Cybersecurity
-- 🌱 Currently learning Python
-- 📍 Recife, Brazil
-- 🚀 Open to learning and internship opportunities
+-  Computer Science student at CESAR School
+-  Interested in Cybersecurity
+-  Currently learning Python
+-  Recife, Brazil
+-  Open to learning and internship opportunities
 
 
-## 🛠️ Languages and Tools
+##  Languages and Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
@@ -36,7 +36,7 @@ academic projects and continuous learning.
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-## 🔐 Areas of Interest
+##  Areas of Interest
 
 - Cybersecurity
 - Information Security
@@ -67,7 +67,7 @@ mazes, characters and challenges.
 **Technologies:** Bitsy, Pixel Art and Game Design.
 
 
-## 📫 Connect with me
+##  Connect with me
 
 Let's connect and share knowledge about technology,
 programming and cybersecurity!
